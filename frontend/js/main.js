@@ -581,9 +581,11 @@ document.addEventListener('DOMContentLoaded', function() {
     if (!mapaLeaflet) {
       mapaLeaflet = L.map('clientMap').setView([latDefecto, lngDefecto], 13);
 
-      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-        maxZoom: 19
+      // Se usan teselas de OpenStreetMap France (no requieren API key ni bloquean por Referer)
+      L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap France | &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+        subdomains: 'abc',
+        maxZoom: 20
       }).addTo(mapaLeaflet);
 
       marcadorLeaflet = L.marker([latDefecto, lngDefecto], {
