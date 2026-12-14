@@ -242,7 +242,7 @@
                 </tr>
               </thead>
               <tbody id="adminTableBody">
-                <!-- Se llena dinámicamente desde app.js -->
+                <!-- Se llena dinámicamente desde main.js -->
               </tbody>
             </table>
           </div>
@@ -284,7 +284,7 @@
 
         <!-- Contenedor Dinámico de Tarjetas de Órdenes del Técnico -->
         <div class="tech-orders-grid" id="techOrdersContainer">
-          <!-- Se renderiza reactivamente desde app.js -->
+          <!-- Se renderiza reactivamente desde main.js -->
         </div>
       </div>
     </section>
@@ -429,7 +429,7 @@
                 </tr>
               </thead>
               <tbody id="clientTableBody">
-                <!-- Se llena dinámicamente desde app.js -->
+                <!-- Se llena dinámicamente desde main.js -->
               </tbody>
             </table>
           </div>
@@ -474,7 +474,7 @@
         <div class="form-group mt-3">
           <label for="selectTechnician" class="form-label">Seleccionar Técnico Especialista *</label>
           <select id="selectTechnician" class="form-control form-select">
-            <!-- Se poblará con técnicos disponibles desde app.js -->
+            <!-- Se poblará con técnicos disponibles desde main.js -->
           </select>
         </div>
 
@@ -600,7 +600,10 @@
   <!-- SCRIPT DE LEAFLET.JS -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 
-  <!-- LÓGICA DE LA APLICACIÓN (SPA CONTROLLER) -->
-  <script src="js/app.js"></script>
+  <!-- LÓGICA DE LA APLICACIÓN (POO MODULAR) -->
+  <script src="js/Usuario.js"></script>
+  <script src="js/Solicitud.js"></script>
+  <script src="js/GestorOpsFlow.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

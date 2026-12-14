@@ -1,6 +1,6 @@
 # OpsFlow — Plataforma de Gestión de Servicios Técnicos en Campo
 
-**OpsFlow** es una aplicación web (SPA) diseñada para centralizar, gestionar y hacer seguimiento en tiempo real de solicitudes y órdenes de trabajo (mantenimientos, reparaciones e instalaciones) para pequeñas empresas de servicios técnicos.
+**OpsFlow** es una aplicación web diseñada para centralizar, gestionar y hacer seguimiento en tiempo real de solicitudes y órdenes de trabajo (mantenimientos, reparaciones e instalaciones) para pequeñas empresas de servicios técnicos.
 
 Este proyecto forma parte del trabajo de grado para la titulación en **Ingeniería de Software** (Corporación Universitaria Iberoamericana).
 
